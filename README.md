@@ -121,6 +121,7 @@
 | ChunkSeeds | https://chunkseeds.com | 在线种子地图：Java / 基岩版生物群系与结构坐标，带可检索种子库 |
 | Block Models | https://www.blockmodels.com | 方块模型分享与下载 |
 | Minecraft Pixel Art | https://minecraft-pixel-art.com/editor/blueprint | Free image-to-block blueprints, material lists and PNG build plans. |
+| ImageToBlocks | https://imagetoblocks.com/image-to-minecraft-pixel-art/ | 把图片转为竖墙或平铺像素画，列出方块用量，支持导出 Java 版 .litematic 和 .schem 文件。 |
 
 ## 开发者资源
 
