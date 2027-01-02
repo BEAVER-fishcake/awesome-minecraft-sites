@@ -97,6 +97,7 @@
 | Ely.by | https://ely.by | 第三方皮肤账户系统，支持离线登录 |
 | Planet Minecraft（皮肤） | https://www.planetminecraft.com/skins | 社区皮肤下载 |
 | Minecraft Skin Lab | https://minecraftskinlab.com | 免费皮肤工具：下载 64×64 皮肤模板、查询玩家皮肤、3D 预览 |
+| SkinGen | https://skingenerator.site | 用照片、绘图或文字生成 Minecraft 皮肤，可 3D 预览并下载 64×64 PNG |
 
 ## 服务器相关
 
